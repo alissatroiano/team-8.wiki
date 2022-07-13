@@ -6,4 +6,5 @@ WORLD EMOJI DAY BRAINSTORM
 - Safe-face/emoji meaning checker
 - Match that Emoji with its' meaning
 - Difference between emojis and emoticons
+- Emojis a "best practice" (A guide for helping people use emojis)
 
