@@ -5,3 +5,5 @@ WORLD EMOJI DAY BRAINSTORM
 - Visual History of Emojis
 - Safe-face/emoji meaning checker
 - Match that Emoji with its' meaning
+- Difference between emojis and emoticons
+
