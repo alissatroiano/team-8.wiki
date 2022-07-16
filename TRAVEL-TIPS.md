@@ -1,6 +1,8 @@
 # Emoji Travel Tips
 
-The following Emoji symbols are nearly all have favicon alternatives so there wont be issues there.  I have included the code for the favicon after each. 
+The following Emoji symbols are nearly all have favicon alternatives so there wont be issues there.  I have included the code for the favicon after each.(edit mode to view them) 
+
+***I just noticed some of the icons are premium***
 
 - “Thumbs-up” may be a sign of approval in Western cultures; but it is considered an obscene gesture in Greece and the Middle East. <i class="fa-regular fa-thumbs-up"></i>
 
