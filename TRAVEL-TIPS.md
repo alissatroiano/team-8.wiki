@@ -6,7 +6,7 @@ The following Emoji symbols are nearly all have favicon alternatives so there wo
 
 - “Thumbs-up” may be a sign of approval in Western cultures; but it is considered an obscene gesture in Greece and the Middle East. <i class="fa-regular fa-thumbs-up"></i>
 
-- While the “waving hand” is used to say hello or goodbye in one language, it can signify the [ending of a friendship](https://emojipedia.org/waving-hand-sign/) in another 
+- While the “waving hand” is used to say hello or goodbye in one language, it can signify the [ending of a friendship](https://emojipedia.org/waving-hand-sign/) in China
 <i class="fa-regular fa-hand-wave"></i>
 
 - In Brazil and Turkey, the “OK” hand gesture is considered as an insult, and is equivalent to giving the middle finger in America. CANT FIND THE FAVICON
