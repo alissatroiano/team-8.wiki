@@ -24,5 +24,15 @@ The following Emoji symbols are nearly all have favicon alternatives so there wo
 
 - “Angel emoji” This in many countries is a symbol of innocence. In china however it can refer to death. <i class="fa-regular fa-face-smile-halo"></i>
 
+- Good Luck Fingers 🤞
+The good luck hand gesture emoji featured the index finger crossed over the middle finger in a symbol of good will.
 
-<img width="323" alt="image" src="https://user-images.githubusercontent.com/90623459/179397472-ef009e4a-d3e9-4c25-96d4-7661af1a8a04.png">
+In the UK, we typically send this to someone who has a big event coming up where good fortune needs to be on their side, such as an exam or job interview.
+
+If you are visiting Vietnam and sending good luck to someone via text, make sure you avoid using this emoji. Your intentions may be good, but this symbol is actually a sign for female genitalia.
+
+- Peace sign emoji  The two finger peace symbol is meant to be a universal gesture. However in the UK and Ireland it can carry the same meaning as the standard middle finger emoji.
+ 
+
+
+
