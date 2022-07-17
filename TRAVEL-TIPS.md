@@ -23,3 +23,6 @@ The following Emoji symbols are nearly all have favicon alternatives so there wo
 <i class="fa-solid fa-hands-praying"></i>
 
 - “Angel emoji” This in many countries is a symbol of innocence. In china however it can refer to death. <i class="fa-regular fa-face-smile-halo"></i>
+
+
+<img width="323" alt="image" src="https://user-images.githubusercontent.com/90623459/179397472-ef009e4a-d3e9-4c25-96d4-7661af1a8a04.png">
